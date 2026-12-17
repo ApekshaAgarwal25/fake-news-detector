@@ -124,7 +124,7 @@ streamlit run app.py
 
 ## Author
 
-**Apeksha Agarwal** — 2nd Year AI/ML Student
+**Apeksha Agarwal** — 3rd Year AI/ML Student
 
 ---
 
